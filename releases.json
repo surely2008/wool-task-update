@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "releases": [
+    {
+      "versionCode": 17,
+      "versionName": "0.4.4",
+      "apkPath": "apk/wool-task-0.4.4.apk",
+      "apkName": "wool-task-0.4.4.apk",
+      "size": 17705953,
+      "sha256": "ebf0bd575d753e6ee6d60dc58bb79e9426a1b7955a3f486e8f3a1596ffaa1597",
+      "changelog": "月周期剩余天数对齐自然月末；跳过按钮改为跳过本次；周几选择修复；任务排序与已完成沉底。",
+      "minSdk": 26,
+      "publishedAt": "2026-12-08T23:00:28+08:00"
+    },
+    {
+      "versionCode": 14,
+      "versionName": "0.4.1",
+      "apkPath": "apk/wool-task-0.4.1.apk",
+      "apkName": "wool-task-0.4.1.apk",
+      "size": 17705953,
+      "sha256": "4c47f522af0f2344d8e55443eb79ff7989a98ed26bd31e05f98f6549df364619",
+      "changelog": "测试产物生成",
+      "minSdk": 26,
+      "publishedAt": "2026-12-08T07:51:46+08:00"
+    }
+  ],
+  "latest": {
+    "versionCode": 17,
+    "versionName": "0.4.4",
+    "apkPath": "apk/wool-task-0.4.4.apk",
+    "apkName": "wool-task-0.4.4.apk",
+    "size": 17705953,
+    "sha256": "ebf0bd575d753e6ee6d60dc58bb79e9426a1b7955a3f486e8f3a1596ffaa1597",
+    "changelog": "月周期剩余天数对齐自然月末；跳过按钮改为跳过本次；周几选择修复；任务排序与已完成沉底。",
+    "minSdk": 26,
+    "publishedAt": "2026-12-08T23:00:28+08:00"
+  }
+}
