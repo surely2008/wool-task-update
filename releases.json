@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "versionCode": 18,
-      "versionName": "0.4.5",
-      "apkPath": "apk/wool-task-0.4.5.apk",
-      "apkName": "wool-task-0.4.5.apk",
+      "versionCode": 19,
+      "versionName": "0.4.6",
+      "apkPath": "apk/wool-task-0.4.6.apk",
+      "apkName": "wool-task-0.4.6.apk",
       "size": 17705953,
-      "sha256": "c00efffe356f4adfa75e5b1da03407dd95de5fe47edccd0bc4c7bbdca45b32f1",
-      "changelog": "隐私清理：移除 APK 中内置的 Tailscale / 内网自建服务器地址，默认更新源改为公开 GitHub 仓库；旧私人地址配置升级后自动清空，可在设置页重新填写。",
+      "sha256": "74ea15e6edb589eae71572597cac163989bfc9d3254a0782e6a6d53b508a80a7",
+      "changelog": "设置页新增更新地址填写说明：三个槽各自的完整 URL 格式、必须写到 releases.json、自建服务器需要提供哪些文件；示例用占位符，不含私人地址。",
       "minSdk": 26,
-      "publishedAt": "2026-12-08T23:11:14+08:00"
+      "publishedAt": "2026-12-08T23:32:24+08:00"
     }
   ],
   "latest": {
-    "versionCode": 18,
-    "versionName": "0.4.5",
-    "apkPath": "apk/wool-task-0.4.5.apk",
-    "apkName": "wool-task-0.4.5.apk",
+    "versionCode": 19,
+    "versionName": "0.4.6",
+    "apkPath": "apk/wool-task-0.4.6.apk",
+    "apkName": "wool-task-0.4.6.apk",
     "size": 17705953,
-    "sha256": "c00efffe356f4adfa75e5b1da03407dd95de5fe47edccd0bc4c7bbdca45b32f1",
-    "changelog": "隐私清理：移除 APK 中内置的 Tailscale / 内网自建服务器地址，默认更新源改为公开 GitHub 仓库；旧私人地址配置升级后自动清空，可在设置页重新填写。",
+    "sha256": "74ea15e6edb589eae71572597cac163989bfc9d3254a0782e6a6d53b508a80a7",
+    "changelog": "设置页新增更新地址填写说明：三个槽各自的完整 URL 格式、必须写到 releases.json、自建服务器需要提供哪些文件；示例用占位符，不含私人地址。",
     "minSdk": 26,
-    "publishedAt": "2026-12-08T23:11:14+08:00"
+    "publishedAt": "2026-12-08T23:32:24+08:00"
   }
 }
