@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "versionCode": 20,
-      "versionName": "0.4.7",
-      "apkPath": "apk/wool-task-0.4.7.apk",
-      "apkName": "wool-task-0.4.7.apk",
-      "size": 17722337,
-      "sha256": "00966bbba31166e91a2e680ce1951a7e446797683dd9f58478b0514b85c68961",
-      "changelog": "修复设置页「下次提醒」仍列出已完成/已过期任务的问题，现在只显示待领取任务；补上桌面小组件点完成时取消闹钟，避免无谓唤醒。",
+      "versionCode": 21,
+      "versionName": "0.5.0",
+      "apkPath": "apk/wool-task-0.5.0.apk",
+      "apkName": "wool-task-0.5.0.apk",
+      "size": 17755260,
+      "sha256": "032224d6584f465fac48797974a478856fe6f38000ae3f7f7bf58e05d9f6223e",
+      "changelog": "新增数据备份与恢复：导出/导入 JSON（覆盖或合并）；邮件备份每周/每月定时提醒，系统邮箱 App 发送，不存邮箱密码。",
       "minSdk": 26,
-      "publishedAt": "2026-12-08T23:38:42+08:00"
+      "publishedAt": "2026-12-09T00:00:09+08:00"
     }
   ],
   "latest": {
-    "versionCode": 20,
-    "versionName": "0.4.7",
-    "apkPath": "apk/wool-task-0.4.7.apk",
-    "apkName": "wool-task-0.4.7.apk",
-    "size": 17722337,
-    "sha256": "00966bbba31166e91a2e680ce1951a7e446797683dd9f58478b0514b85c68961",
-    "changelog": "修复设置页「下次提醒」仍列出已完成/已过期任务的问题，现在只显示待领取任务；补上桌面小组件点完成时取消闹钟，避免无谓唤醒。",
+    "versionCode": 21,
+    "versionName": "0.5.0",
+    "apkPath": "apk/wool-task-0.5.0.apk",
+    "apkName": "wool-task-0.5.0.apk",
+    "size": 17755260,
+    "sha256": "032224d6584f465fac48797974a478856fe6f38000ae3f7f7bf58e05d9f6223e",
+    "changelog": "新增数据备份与恢复：导出/导入 JSON（覆盖或合并）；邮件备份每周/每月定时提醒，系统邮箱 App 发送，不存邮箱密码。",
     "minSdk": 26,
-    "publishedAt": "2026-12-08T23:38:42+08:00"
+    "publishedAt": "2026-12-09T00:00:09+08:00"
   }
 }
