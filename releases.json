@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "versionCode": 22,
-      "versionName": "0.5.1",
-      "apkPath": "apk/wool-task-0.5.1.apk",
-      "apkName": "wool-task-0.5.1.apk",
+      "versionCode": 23,
+      "versionName": "0.5.2",
+      "apkPath": "apk/wool-task-0.5.2.apk",
+      "apkName": "wool-task-0.5.2.apk",
       "size": 17755260,
-      "sha256": "7c6c8a003d85b6f4920980dcce501818085fb0db0660410d973e5de530ad2eab",
-      "changelog": "分组字段新增现有分组芯片清单，点击选用；输入新名字即可新建分组。",
+      "sha256": "2c7774b8e5fe717dd787fff54e6eb44ce3eb4e1dbe320eef146ab09463fc2876",
+      "changelog": "首页分组筛选栏改为左右滑动，分组多时不再被挤出屏幕。",
       "minSdk": 26,
-      "publishedAt": "2026-12-09T17:16:57+08:00"
+      "publishedAt": "2026-12-09T21:03:52+08:00"
     }
   ],
   "latest": {
-    "versionCode": 22,
-    "versionName": "0.5.1",
-    "apkPath": "apk/wool-task-0.5.1.apk",
-    "apkName": "wool-task-0.5.1.apk",
+    "versionCode": 23,
+    "versionName": "0.5.2",
+    "apkPath": "apk/wool-task-0.5.2.apk",
+    "apkName": "wool-task-0.5.2.apk",
     "size": 17755260,
-    "sha256": "7c6c8a003d85b6f4920980dcce501818085fb0db0660410d973e5de530ad2eab",
-    "changelog": "分组字段新增现有分组芯片清单，点击选用；输入新名字即可新建分组。",
+    "sha256": "2c7774b8e5fe717dd787fff54e6eb44ce3eb4e1dbe320eef146ab09463fc2876",
+    "changelog": "首页分组筛选栏改为左右滑动，分组多时不再被挤出屏幕。",
     "minSdk": 26,
-    "publishedAt": "2026-12-09T17:16:57+08:00"
+    "publishedAt": "2026-12-09T21:03:52+08:00"
   }
 }
