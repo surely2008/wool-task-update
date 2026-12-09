@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "versionCode": 21,
-      "versionName": "0.5.0",
-      "apkPath": "apk/wool-task-0.5.0.apk",
-      "apkName": "wool-task-0.5.0.apk",
+      "versionCode": 22,
+      "versionName": "0.5.1",
+      "apkPath": "apk/wool-task-0.5.1.apk",
+      "apkName": "wool-task-0.5.1.apk",
       "size": 17755260,
-      "sha256": "032224d6584f465fac48797974a478856fe6f38000ae3f7f7bf58e05d9f6223e",
-      "changelog": "新增数据备份与恢复：导出/导入 JSON（覆盖或合并）；邮件备份每周/每月定时提醒，系统邮箱 App 发送，不存邮箱密码。",
+      "sha256": "7c6c8a003d85b6f4920980dcce501818085fb0db0660410d973e5de530ad2eab",
+      "changelog": "分组字段新增现有分组芯片清单，点击选用；输入新名字即可新建分组。",
       "minSdk": 26,
-      "publishedAt": "2026-12-09T00:00:09+08:00"
+      "publishedAt": "2026-12-09T17:16:57+08:00"
     }
   ],
   "latest": {
-    "versionCode": 21,
-    "versionName": "0.5.0",
-    "apkPath": "apk/wool-task-0.5.0.apk",
-    "apkName": "wool-task-0.5.0.apk",
+    "versionCode": 22,
+    "versionName": "0.5.1",
+    "apkPath": "apk/wool-task-0.5.1.apk",
+    "apkName": "wool-task-0.5.1.apk",
     "size": 17755260,
-    "sha256": "032224d6584f465fac48797974a478856fe6f38000ae3f7f7bf58e05d9f6223e",
-    "changelog": "新增数据备份与恢复：导出/导入 JSON（覆盖或合并）；邮件备份每周/每月定时提醒，系统邮箱 App 发送，不存邮箱密码。",
+    "sha256": "7c6c8a003d85b6f4920980dcce501818085fb0db0660410d973e5de530ad2eab",
+    "changelog": "分组字段新增现有分组芯片清单，点击选用；输入新名字即可新建分组。",
     "minSdk": 26,
-    "publishedAt": "2026-12-09T00:00:09+08:00"
+    "publishedAt": "2026-12-09T17:16:57+08:00"
   }
 }
