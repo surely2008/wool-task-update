@@ -2,26 +2,26 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "versionCode": 23,
-      "versionName": "0.5.2",
-      "apkPath": "apk/wool-task-0.5.2.apk",
-      "apkName": "wool-task-0.5.2.apk",
+      "versionCode": 24,
+      "versionName": "0.5.3",
+      "apkPath": "apk/wool-task-0.5.3.apk",
+      "apkName": "wool-task-0.5.3.apk",
       "size": 17755260,
-      "sha256": "2c7774b8e5fe717dd787fff54e6eb44ce3eb4e1dbe320eef146ab09463fc2876",
-      "changelog": "首页分组筛选栏改为左右滑动，分组多时不再被挤出屏幕。",
+      "sha256": "f4ec5372c0c9b3407df5a1ac582fba2cb88eecf0d5308cbd5d366b3f4cef7fd4",
+      "changelog": "修复小组件显示无待办但首页有的刷新顺序问题；列表筛选补上分组条件。",
       "minSdk": 26,
-      "publishedAt": "2026-12-09T21:03:52+08:00"
+      "publishedAt": "2026-12-10T07:12:55+08:00"
     }
   ],
   "latest": {
-    "versionCode": 23,
-    "versionName": "0.5.2",
-    "apkPath": "apk/wool-task-0.5.2.apk",
-    "apkName": "wool-task-0.5.2.apk",
+    "versionCode": 24,
+    "versionName": "0.5.3",
+    "apkPath": "apk/wool-task-0.5.3.apk",
+    "apkName": "wool-task-0.5.3.apk",
     "size": 17755260,
-    "sha256": "2c7774b8e5fe717dd787fff54e6eb44ce3eb4e1dbe320eef146ab09463fc2876",
-    "changelog": "首页分组筛选栏改为左右滑动，分组多时不再被挤出屏幕。",
+    "sha256": "f4ec5372c0c9b3407df5a1ac582fba2cb88eecf0d5308cbd5d366b3f4cef7fd4",
+    "changelog": "修复小组件显示无待办但首页有的刷新顺序问题；列表筛选补上分组条件。",
     "minSdk": 26,
-    "publishedAt": "2026-12-09T21:03:52+08:00"
+    "publishedAt": "2026-12-10T07:12:55+08:00"
   }
 }
