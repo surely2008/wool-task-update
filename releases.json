@@ -2,26 +2,27 @@
   "schemaVersion": 1,
   "releases": [
     {
-      "versionCode": 24,
-      "versionName": "0.5.3",
-      "apkPath": "apk/wool-task-0.5.3.apk",
-      "apkName": "wool-task-0.5.3.apk",
-      "size": 17755260,
-      "sha256": "f4ec5372c0c9b3407df5a1ac582fba2cb88eecf0d5308cbd5d366b3f4cef7fd4",
-      "changelog": "修复小组件显示无待办但首页有的刷新顺序问题；列表筛选补上分组条件。",
+      "versionCode": 25,
+      "versionName": "0.5.4",
+      "apkPath": "apk/wool-task-0.5.4.apk",
+      "apkName": "wool-task-0.5.4.apk",
+      "size": 17788351,
+      "sha256": "660eaad44af7636767442e7b37401fd716846aad9a0965c379d006d2f72b0f39",
+      "changelog": "新增悬浮秒表：首页顶栏时钟按钮一键开关，屏幕左上角显示当前时间的秒（含一位小数，如 07.3）。设置页可调整位置 X/Y、字体大小、文字与背景颜色、是否显示完整时间。首次使用需授予「显示在其他应用上层」权限，通知栏常驻提示可一键关闭；开机与升级后自动恢复。",
       "minSdk": 26,
-      "publishedAt": "2026-12-10T07:12:55+08:00"
+      "publishedAt": "2026-12-13T22:50:49+08:00"
     }
   ],
   "latest": {
-    "versionCode": 24,
-    "versionName": "0.5.3",
-    "apkPath": "apk/wool-task-0.5.3.apk",
-    "apkName": "wool-task-0.5.3.apk",
-    "size": 17755260,
-    "sha256": "f4ec5372c0c9b3407df5a1ac582fba2cb88eecf0d5308cbd5d366b3f4cef7fd4",
-    "changelog": "修复小组件显示无待办但首页有的刷新顺序问题；列表筛选补上分组条件。",
+    "versionCode": 25,
+    "versionName": "0.5.4",
+    "apkPath": "apk/wool-task-0.5.4.apk",
+    "apkName": "wool-task-0.5.4.apk",
+    "size": 17788351,
+    "sha256": "660eaad44af7636767442e7b37401fd716846aad9a0965c379d006d2f72b0f39",
+    "changelog": "新增悬浮秒表：首页顶栏时钟按钮一键开关，屏幕左上角显示当前时间的秒（含一位小数，如 07.3）。设置页可调整位置 X/Y、字体大小、文字与背景颜色、是否显示完整时间。首次使用需授予「显示在其他应用上层」权限，通知栏常驻提示可一键关闭；开机与升级后自动恢复。",
     "minSdk": 26,
-    "publishedAt": "2026-12-10T07:12:55+08:00"
-  }
+    "publishedAt": "2026-12-13T22:50:49+08:00"
+  },
+  "updatedAt": "2026-12-13T22:50:49+08:00"
 }
