@@ -2,6 +2,17 @@
   "schemaVersion": 1,
   "releases": [
     {
+      "versionCode": 28,
+      "versionName": "0.5.7",
+      "apkPath": "apk/wool-task-0.5.7.apk",
+      "apkName": "wool-task-0.5.7.apk",
+      "size": 17870326,
+      "sha256": "67fabdb3fb8356ec6b933c925df307fea00fb620d4dd697d0b00172a1c9fc786",
+      "changelog": "1. 默认更新源改为国内可用的 GitHub 加速镜像（gh-proxy.com），国内网络下检查更新、下载安装包不再超时。\n2. 检查更新时自动在 gh-proxy.com / ghfast.top / ghproxy.net / 直连之间依次重试，下载失败也会自动换源。\n3. 「设置 → 应用更新」新增「恢复默认镜像地址」按钮，可一键回到默认加速地址。\n4. 更新说明与帮助页同步补充镜像使用方法。",
+      "minSdk": 26,
+      "publishedAt": "2026-12-15T08:42:49+08:00"
+    },
+    {
       "versionCode": 27,
       "versionName": "0.5.6",
       "apkPath": "apk/wool-task-0.5.6.apk",
@@ -14,14 +25,14 @@
     }
   ],
   "latest": {
-    "versionCode": 27,
-    "versionName": "0.5.6",
-    "apkPath": "apk/wool-task-0.5.6.apk",
-    "apkName": "wool-task-0.5.6.apk",
-    "size": 17853942,
-    "sha256": "2198ece98ea85f2511c8d71fce63d27b8bc411ed57b1689250081530d67fefbe",
-    "changelog": "云同步推荐方案新增「飞牛 fnOS NAS」条目，注明 WebDAV 默认端口 5005/5006、路径需带共享文件夹名、不建议开启远程 WebDAV；WebDAV 密码输入框文案改为「坚果云填应用密码，NAS 填登录密码」；401/403 错误提示不再只针对坚果云",
+    "versionCode": 28,
+    "versionName": "0.5.7",
+    "apkPath": "apk/wool-task-0.5.7.apk",
+    "apkName": "wool-task-0.5.7.apk",
+    "size": 17870326,
+    "sha256": "67fabdb3fb8356ec6b933c925df307fea00fb620d4dd697d0b00172a1c9fc786",
+    "changelog": "1. 默认更新源改为国内可用的 GitHub 加速镜像（gh-proxy.com），国内网络下检查更新、下载安装包不再超时。\n2. 检查更新时自动在 gh-proxy.com / ghfast.top / ghproxy.net / 直连之间依次重试，下载失败也会自动换源。\n3. 「设置 → 应用更新」新增「恢复默认镜像地址」按钮，可一键回到默认加速地址。\n4. 更新说明与帮助页同步补充镜像使用方法。",
     "minSdk": 26,
-    "publishedAt": "2026-12-15T08:12:51+08:00"
+    "publishedAt": "2026-12-15T08:42:49+08:00"
   }
 }
